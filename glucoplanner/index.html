@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>GlucoPlanner: offline type 2 diabetes treatment plans</title>
 <meta name="description" content="GlucoPlanner is an Android app for clinicians that drafts type 2 diabetes treatment plans from the ADA Standards of Care, fully offline on the phone.">
-<meta name="theme-color" content="#0B0D0E" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#F6F7F9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B1416" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F2F6F6" media="(prefers-color-scheme: light)">
 <link rel="icon" type="image/png" href="img/icon.png">
 <link rel="apple-touch-icon" href="img/icon.png">
 <meta property="og:type" content="website">
@@ -19,15 +19,15 @@
 @font-face{font-family:"JetBrains Mono";font-weight:100 800;font-display:swap;src:url(fonts/jetbrains-mono-latin.woff2) format("woff2")}
 
 :root{
-  --bg:#F6F7F9; --panel:#FFFFFF; --sunk:#EEF1F4; --line:#DCE1E7; --ink:#101418; --muted:#556170;
-  --accent:#0F766E; --accent-soft:#E2F4F1; --glow:rgba(15,118,110,.14);
+  --bg:#F2F6F6; --panel:#FFFFFF; --sunk:#E9F0F0; --line:#D8E2E3; --ink:#10272A; --muted:#566B6E;
+  --accent:#0E6B73; --accent-soft:#DDEFF0; --glow:rgba(14,107,115,.16);
   --sans:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
   --radius:18px; color-scheme:light;
 }
 @media (prefers-color-scheme:dark){:root{
-  --bg:#0B0D0E; --panel:#131618; --sunk:#1A1E21; --line:#262B30; --ink:#ECEEF0; --muted:#97A0AA;
-  --accent:#2DD4BF; --accent-soft:#0F2A27; --glow:rgba(45,212,191,.13); color-scheme:dark}}
+  --bg:#0B1416; --panel:#121E21; --sunk:#1A2A2D; --line:#26393C; --ink:#E4EEEF; --muted:#93A9AC;
+  --accent:#5CC3CB; --accent-soft:#15363A; --glow:rgba(92,195,203,.14); color-scheme:dark}}
 
 *{box-sizing:border-box}
 html{background:var(--bg)}
@@ -115,6 +115,9 @@ footer a:hover{color:var(--ink)}
 
 article{max-width:760px}article h2{font-size:22px;margin:34px 0 8px;letter-spacing:-.01em}article p,article li{color:var(--muted)}
 .gallery.wide figure{flex-basis:auto}.gallery.wide img.land{width:470px;aspect-ratio:auto}
+
+.store{background:var(--accent);color:#FFFFFF}
+@media (prefers-color-scheme:dark){.store{color:#06292C}}
 </style>
 </head>
 <body>

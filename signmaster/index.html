@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>SignMaster: learn sign language with instant AI feedback</title>
 <meta name="description" content="SignMaster is an Android app for learning American Sign Language: watch a sign, copy it in front of your camera and get instant AI feedback.">
-<meta name="theme-color" content="#0B0D0E" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#F6F7F9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0F172A" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F8FAFC" media="(prefers-color-scheme: light)">
 <link rel="icon" type="image/png" href="img/icon.png">
 <link rel="apple-touch-icon" href="img/icon.png">
 <meta property="og:type" content="website">
@@ -19,15 +19,15 @@
 @font-face{font-family:"JetBrains Mono";font-weight:100 800;font-display:swap;src:url(fonts/jetbrains-mono-latin.woff2) format("woff2")}
 
 :root{
-  --bg:#F6F7F9; --panel:#FFFFFF; --sunk:#EEF1F4; --line:#DCE1E7; --ink:#101418; --muted:#556170;
-  --accent:#4F46E5; --accent-soft:#EEF0FF; --glow:rgba(79,70,229,.16);
+  --bg:#F8FAFC; --panel:#FFFFFF; --sunk:#F1F5F9; --line:#E2E8F0; --ink:#0F172A; --muted:#64748B;
+  --accent:#4F46E5; --accent-soft:#EEF2FF; --glow:rgba(124,58,237,.16);
   --sans:"Inter",ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
   --radius:18px; color-scheme:light;
 }
 @media (prefers-color-scheme:dark){:root{
-  --bg:#0B0D0E; --panel:#131618; --sunk:#1A1E21; --line:#262B30; --ink:#ECEEF0; --muted:#97A0AA;
-  --accent:#A5B4FC; --accent-soft:#1E1B4B; --glow:rgba(129,140,248,.16); color-scheme:dark}}
+  --bg:#0F172A; --panel:#1E293B; --sunk:#172033; --line:#334155; --ink:#F1F5F9; --muted:#94A3B8;
+  --accent:#818CF8; --accent-soft:#1E1B4B; --glow:rgba(129,140,248,.18); color-scheme:dark}}
 
 *{box-sizing:border-box}
 html{background:var(--bg)}
@@ -115,6 +115,12 @@ footer a:hover{color:var(--ink)}
 
 article{max-width:760px}article h2{font-size:22px;margin:34px 0 8px;letter-spacing:-.01em}article p,article li{color:var(--muted)}
 .gallery.wide figure{flex-basis:auto}.gallery.wide img.land{width:470px;aspect-ratio:auto}
+
+.grad{background:linear-gradient(90deg,#4F46E5,#7C3AED);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media (prefers-color-scheme:dark){.grad{background-image:linear-gradient(90deg,#818CF8,#C084FC)}}
+
+.store{background:var(--accent);color:#FFFFFF}
+@media (prefers-color-scheme:dark){.store{color:#1E1B4B}}
 </style>
 </head>
 <body>
@@ -135,7 +141,7 @@ article{max-width:760px}article h2{font-size:22px;margin:34px 0 8px;letter-spaci
     <div class="wrap">
       <div>
         <div class="eyebrow">Android app</div>
-        <h1>Learn sign language, one sign at a time</h1>
+        <h1>Learn <span class="grad">sign language</span>, one sign at a time</h1>
         <p class="lede">Watch a sign, copy it in front of your camera, and get instant feedback on what to fix.</p>
         <ul class="chips"><li>Words and sentences</li><li>Camera practice</li><li>AI feedback</li><li>Three levels</li></ul>
         <div class="cta">
